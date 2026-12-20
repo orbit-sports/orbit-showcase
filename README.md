@@ -122,9 +122,9 @@
 * **Official Website:** [join-orbit.app](https://join-orbit.app) *(Coming soon)*
 * **iOS App Store:** *In development — link coming at launch*
 * **Contact:** [hello@join-orbit.app](mailto:hello@join-orbit.app)<img width="945" height="1824" alt="bonsai part 1" src="https://github.com/user-attachments/assets/e46582c0-9cb9-49f1-8780-8a9d753500ff" />
-<img width="200" height="1908" alt="part 5" src="https://github.com/user-attachments/assets/5a956cb0-d151-4e14-bc4b-3d62d70251f7" />
-<img width="200" height="1928" alt="part 6" src="https://github.com/user-attachments/assets/30f1da66-b0a5-4e09-9070-bb3a6832296f" />
-<img width="200" height="1931" alt="part 7" src="https://github.com/user-attachments/assets/232ccd5b-2a24-4f27-b7a2-ccc611b32fc6" />
+<img width="200" height="500" alt="part 5" src="https://github.com/user-attachments/assets/5a956cb0-d151-4e14-bc4b-3d62d70251f7" />
+<img width="200" height="500" alt="part 6" src="https://github.com/user-attachments/assets/30f1da66-b0a5-4e09-9070-bb3a6832296f" />
+<img width="200" height="500" alt="part 7" src="https://github.com/user-attachments/assets/232ccd5b-2a24-4f27-b7a2-ccc611b32fc6" />
 
 
 https://github.com/user-attachments/assets/33ff88b0-e0db-4566-8337-198622e175ad
@@ -137,17 +137,17 @@ https://github.com/user-attachments/assets/bd9eeee5-d3c6-46e1-9732-ae826e353fc1
 
 https://github.com/user-attachments/assets/f972e9f8-03f8-4598-ae32-66ab88634552
 
-<img width="200" height="1921" alt="onboarding 3" src="https://github.com/user-attachments/assets/c4e6264e-2027-4b94-a315-76eeb094397c" />
-<img width="200" height="1921" alt="onboarding 2" src="https://github.com/user-attachments/assets/253bb12b-8b8f-4517-9485-07d8bee84f9a" />
-<img width="200" height="1931" alt="onboarding" src="https://github.com/user-attachments/assets/0d91174c-d306-4c40-bd3e-af7d42914292" />
-<img width="200" height="1924" alt="chat 1" src="https://github.com/user-attachments/assets/dc2b76ed-281c-46ed-bbc2-f240459e0a7d" />
-<img width="200" height="1908" alt="part 8" src="https://github.com/user-attachments/assets/18b5812f-8927-4a2b-87e7-8e8f4777d3bf" />
-<img width="200" height="1937" alt="part 3" src="https://github.com/user-attachments/assets/7a66c7fc-9a0f-4409-869c-c123ee87b551" />
-<img width="200" height="1937" alt="orbits 1" src="https://github.com/user-attachments/assets/74c8b4bd-fb4e-417b-9a10-ffec70691f9e" />
-<img width="200" height="1908" alt="orbits 2" src="https://github.com/user-attachments/assets/1731b194-4985-45e9-8e71-9e21eab4957b" />
-<img width="200" height="1908" alt="part 2" src="https://github.com/user-attachments/assets/45babf0c-6322-49de-929b-dbe75ab19ff8" />
+<img width="200" height="500" alt="onboarding 3" src="https://github.com/user-attachments/assets/c4e6264e-2027-4b94-a315-76eeb094397c" />
+<img width="200" height="500" alt="onboarding 2" src="https://github.com/user-attachments/assets/253bb12b-8b8f-4517-9485-07d8bee84f9a" />
+<img width="200" height="500" alt="onboarding" src="https://github.com/user-attachments/assets/0d91174c-d306-4c40-bd3e-af7d42914292" />
+<img width="200" height="500" alt="chat 1" src="https://github.com/user-attachments/assets/dc2b76ed-281c-46ed-bbc2-f240459e0a7d" />
+<img width="200" height="500" alt="part 8" src="https://github.com/user-attachments/assets/18b5812f-8927-4a2b-87e7-8e8f4777d3bf" />
+<img width="200" height="500" alt="part 3" src="https://github.com/user-attachments/assets/7a66c7fc-9a0f-4409-869c-c123ee87b551" />
+<img width="200" height="500" alt="orbits 1" src="https://github.com/user-attachments/assets/74c8b4bd-fb4e-417b-9a10-ffec70691f9e" />
+<img width="200" height="500" alt="orbits 2" src="https://github.com/user-attachments/assets/1731b194-4985-45e9-8e71-9e21eab4957b" />
+<img width="200" height="500" alt="part 2" src="https://github.com/user-attachments/assets/45babf0c-6322-49de-929b-dbe75ab19ff8" />
 
 
 https://github.com/user-attachments/assets/0e7c2362-6b0a-45c7-9e9e-c5c6bc7fcc55
 
-<img width="200" height="1915" alt="part 1" src="https://github.com/user-attachments/assets/5f7e2553-bdad-420a-b966-87708a8da5b0" />
+<img width="200" height="500" alt="part 1" src="https://github.com/user-attachments/assets/5f7e2553-bdad-420a-b966-87708a8da5b0" />

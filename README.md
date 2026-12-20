@@ -19,22 +19,19 @@
 
 <table>
   <tr>
-    <td align="center" width="180">
-      <img width="180" alt="onboarding" src="https://github.com/user-attachments/assets/97c23ba1-d395-4978-bcc0-fa33d65e5601" />
+    <td align="center" width="230">
+      <img width="230" alt="onboarding" src="https://github.com/user-attachments/assets/39e2fb1b-4962-474b-a150-2c4b492bea97" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="onboarding 2" src="https://github.com/user-attachments/assets/fb0a3bb0-11de-4ca1-9234-e43fb6bf8cc4" />
+    <td align="center" width="230">
+      <img width="230" alt="onboarding 2" src="https://github.com/user-attachments/assets/51d550dd-13d1-45fe-916a-d1e5d388c316" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="onboarding 3" src="https://github.com/user-attachments/assets/d4c5cfe8-ead7-4e92-baee-9b475c0c70c1" />
-    </td>
-    <td align="center" width="180">
-
-https://github.com/user-attachments/assets/77d78c32-a8bc-4598-b31f-0b3b946a4294
-
+    <td align="center" width="230">
+      <img width="230" alt="onboarding 3" src="https://github.com/user-attachments/assets/eb634984-ee47-4ebd-a42a-386c7901f2d2" />
     </td>
   </tr>
 </table>
+
+https://github.com/user-attachments/assets/67c65998-df62-4eec-987f-07bd7c88dccc
 
 ---
 
@@ -42,22 +39,34 @@ https://github.com/user-attachments/assets/77d78c32-a8bc-4598-b31f-0b3b946a4294
 
 <table>
   <tr>
-    <td align="center" width="180">
-      <img width="180" alt="orbits 1" src="https://github.com/user-attachments/assets/f428becd-f98f-4f26-8bc7-bb3d358e356a" />
+    <td align="center" width="230">
+      <img width="230" alt="part 1" src="https://github.com/user-attachments/assets/923d2848-7f9c-4f1d-ab8b-fa490f4f7506" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="orbits 2" src="https://github.com/user-attachments/assets/c2e6b57a-15b2-4144-bfd0-d6663f44f9d0" />
+    <td align="center" width="230">
+      <img width="230" alt="part 8" src="https://github.com/user-attachments/assets/c1b0b650-93e0-46bc-8cd6-49e6c56cdc36" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="chat 1" src="https://github.com/user-attachments/assets/9ab5d551-64e7-4335-b213-e34ad572518e" />
+    <td align="center" width="230">
+      <img width="230" alt="part 2" src="https://github.com/user-attachments/assets/f0e7006e-ec39-4e93-a898-07d69f9c282c" />
     </td>
-    <td align="center" width="180">
-
-https://github.com/user-attachments/assets/9222d94a-845a-4eba-a0bc-fc218d45e817
-
+    <td align="center" width="230">
+      <img width="230" alt="part 3" src="https://github.com/user-attachments/assets/78d68078-9a5f-4b5a-a8e3-d0e002ee82e9" />
     </td>
   </tr>
+  <tr>
+    <td align="center" width="230">
+      <img width="230" alt="orbits 2" src="https://github.com/user-attachments/assets/20598859-8b69-4698-a804-267469f00d23" />
+    </td>
+    <td align="center" width="230">
+      <img width="230" alt="orbits 1" src="https://github.com/user-attachments/assets/66f01865-d0ed-4f7f-a99d-a43b36c1e54d" />
+    </td>
+    <td align="center" width="230">
+      <img width="230" alt="chat 1" src="https://github.com/user-attachments/assets/e0cafd30-1123-4e20-9eeb-08e3f6ce915b" />
+    </td>
+    <td align="center" width="230"></td>
+  </tr>
 </table>
+
+https://github.com/user-attachments/assets/631e2776-8a3c-4bf2-a056-cfbae1010a68
 
 ---
 
@@ -70,17 +79,37 @@ https://github.com/user-attachments/assets/9222d94a-845a-4eba-a0bc-fc218d45e817
 
 <table>
   <tr>
-    <td align="center" width="180">
-      <img width="180" alt="bonsai part 1" src="https://github.com/user-attachments/assets/35e4f64e-a23e-4655-a4af-bc7ed08d824a" />
+    <td align="center" width="230">
+      <img width="230" alt="part 5" src="https://github.com/user-attachments/assets/805680d7-0360-4dcd-8764-dec036f5d429" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="part 1" src="https://github.com/user-attachments/assets/245b5133-c5df-45f9-b0f3-dc928533d3b4" />
+    <td align="center" width="230">
+      <img width="230" alt="bonsai part 1" src="https://github.com/user-attachments/assets/91de1a88-ef52-4098-86c4-c11b08a196c2" />
     </td>
-    <td align="center" width="180">
-      <img width="180" alt="part 2" src="https://github.com/user-attachments/assets/794acad1-2c56-4c02-83a3-4f759792536f" />
-    </td>
-    <td align="center" width="180">
-      <img width="180" alt="part 3" src="https://github.com/user-attachments/assets/b172544a-2393-4fa9-b908-620ce212d624" />
-    </td>
-    <td align="center" width="180">
+  </tr>
+</table>
 
+https://github.com/user-attachments/assets/f9dce94d-0ead-4fad-8f5a-1ef0576e1f10
+
+---
+
+## 5. Wallet
+
+<table>
+  <tr>
+    <td align="center" width="230">
+      <img width="230" alt="part 6" src="https://github.com/user-attachments/assets/f18f6472-31a9-4ffe-8606-737759953085" />
+    </td>
+    <td align="center" width="230">
+      <img width="230" alt="part 7" src="https://github.com/user-attachments/assets/3d17f7c3-ff43-4cc4-baf8-b0e690199ab7" />
+    </td>
+  </tr>
+</table>
+
+https://github.com/user-attachments/assets/50ace35f-a77f-4278-9b16-2ac081bbeb3a
+
+---
+
+## Download & Links
+- **Website:** [join-orbit.app](https://join-orbit.app) *(Launching soon)*
+- **iOS App Store:** *In development*
+- **Contact:** [hello@join-orbit.app](mailto:hello@join-orbit.app)

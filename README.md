@@ -1,17 +1,10 @@
 <div align="center">
   <h1>Welcome to Orbit</h1>
-  <p>
-    <!-- Write your short description here -->
-  </p>
-  <p>
-    <a href="#1-onboarding">Onboarding</a> •
-    <a href="#2-home-screen">Home Screen</a> •
-    <a href="#3-explore">Explore</a> •
-    <a href="#4-profile">Profile</a> •
-    <a href="#5-wallet">Wallet</a> •
-    <a href="#download--links">Download</a>
-  </p>
 </div>
+
+Orbit is a sports networking app built for students and young professionals in Vienna to discover, join, and host real-world sport sessions. It eliminates messy group-chat coordination by housing everything in one simple ‘Orbits’ hub and keeps networking authentic by requiring an in-person QR code scan to add friends.
+
+Beyond organizing matches and post-game hangouts, Orbit features a daily Activity Feed where users post their sessions to show what they’ve played and network with other athletes around the city. The home screen tracks total hours played broken down by sport, while each user’s profile features a personal bonsai that grows as they stay active.
 
 ---
 

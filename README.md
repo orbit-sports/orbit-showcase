@@ -10,9 +10,7 @@
   to discover, join, and host real-world sports sessions.
 </p>
 
-<p align="center">
-  <a href="orbit/tour.mp4?raw=true">Watch the product tour</a> &nbsp;·&nbsp; 0:50
-</p>
+https://github.com/user-attachments/assets/d09bdb21-799b-459d-b716-32f089e47ea8
 
 <br>
 

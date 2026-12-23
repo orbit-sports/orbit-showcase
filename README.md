@@ -1,7 +1,6 @@
 <div align="center">
 <img src="https://github.com/orbit-sports.png?size=400" alt="orbit logo" width="112">
 <h1>Orbit</h1>
-<h3>Real sport. Real people. Vienna.</h3>
 Orbit is a sports networking app for students and young professionals<br>
 to discover, join and host real-world sport sessions.
 <a href="#home">Home</a>   ·   <a href="#orbits">Orbits</a>   ·   <a href="#explore">Explore</a>   ·   <a href="#profile">Profile</a>   ·   <a href="#wallet">Wallet</a>   ·   <a href="#onboarding">Onboarding</a>

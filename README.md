@@ -25,9 +25,13 @@
 
 <br />
 
-| Live Walkthrough | Browse Sessions | Match Details |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/09f15a95-e7b7-4094-954c-b26c4ae08894 | <img src="https://github.com/user-attachments/assets/681da243-7a45-45d9-b255-29c8528d665d" width="215" alt="Explore Feed" /> | <img src="https://github.com/user-attachments/assets/be45458e-2480-479e-ae72-c1af6e22f61f" width="215" alt="Session Details" /> |
+| Browse Sessions | Match Details |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/681da243-7a45-45d9-b255-29c8528d665d" width="240" alt="Explore Feed" /> | <img src="https://github.com/user-attachments/assets/be45458e-2480-479e-ae72-c1af6e22f61f" width="240" alt="Session Details" /> |
+
+<br />
+
+https://github.com/user-attachments/assets/09f15a95-e7b7-4094-954c-b26c4ae08894
 
 <br /><br />
 
@@ -40,9 +44,13 @@
 
 <br />
 
-| Live Walkthrough | Sport Hour Tracker | Daily Activity Feed |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/4ff23cb0-684b-4bbb-b7c1-9b3b4c9086c1 | <img src="https://github.com/user-attachments/assets/ea37e26c-693d-43b8-8db8-b89732bc4723" width="215" alt="Home Screen" /> | <img src="https://github.com/user-attachments/assets/ded5a2c4-2af1-4ec5-b522-6e0c1cb66422" width="215" alt="Activity Feed" /> |
+| Sport Hour Tracker | Daily Activity Feed |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/ea37e26c-693d-43b8-8db8-b89732bc4723" width="240" alt="Home Screen" /> | <img src="https://github.com/user-attachments/assets/ded5a2c4-2af1-4ec5-b522-6e0c1cb66422" width="240" alt="Activity Feed" /> |
+
+<br />
+
+https://github.com/user-attachments/assets/4ff23cb0-684b-4bbb-b7c1-9b3b4c9086c1
 
 <br /><br />
 
@@ -55,9 +63,13 @@
 
 <br />
 
-| Live Walkthrough | Your Orbits | Match Coordination |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/9874e80e-2d06-4512-85e0-135aa13acfb3 | <img src="https://github.com/user-attachments/assets/d324db4c-4053-4d02-9066-d78aee18acfa" width="215" alt="Orbits Hub" /> | <img src="https://github.com/user-attachments/assets/e96acc19-2c85-4414-bbe6-62e255f92bd2" width="215" alt="Group Details" /> |
+| Your Orbits | Match Coordination |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/d324db4c-4053-4d02-9066-d78aee18acfa" width="240" alt="Orbits Hub" /> | <img src="https://github.com/user-attachments/assets/e96acc19-2c85-4414-bbe6-62e255f92bd2" width="240" alt="Group Details" /> |
+
+<br />
+
+https://github.com/user-attachments/assets/9874e80e-2d06-4512-85e0-135aa13acfb3
 
 <br /><br />
 
@@ -70,9 +82,13 @@
 
 <br />
 
-| Live Walkthrough | Wallet Overview | Payment & Payouts |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/5b6b7bf0-e371-4c85-8e8e-76170aa45155 | <img src="https://github.com/user-attachments/assets/6155664f-d9fa-45fc-82b3-272549abad3f" width="215" alt="Wallet" /> | <img src="https://github.com/user-attachments/assets/c76d6aee-2c8b-4c94-8094-255ce70d927d" width="215" alt="Stripe Payouts" /> |
+| Wallet Overview | Payment & Payouts |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/6155664f-d9fa-45fc-82b3-272549abad3f" width="240" alt="Wallet" /> | <img src="https://github.com/user-attachments/assets/c76d6aee-2c8b-4c94-8094-255ce70d927d" width="240" alt="Stripe Payouts" /> |
+
+<br />
+
+https://github.com/user-attachments/assets/5b6b7bf0-e371-4c85-8e8e-76170aa45155
 
 <br /><br />
 
@@ -85,9 +101,13 @@
 
 <br />
 
-| Live Walkthrough | Profile & Bonsai | In-Person QR Scan |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/f9814098-08fc-43ad-ae94-152001c8b78c | <img src="https://github.com/user-attachments/assets/7943aef8-6547-48a6-8fe7-359838813b79" width="215" alt="Profile & Bonsai" /> | <img src="https://github.com/user-attachments/assets/10e815b3-ad1e-40a7-bea2-5034fdfe4508" width="215" alt="QR Code Scan" /> |
+| Profile & Bonsai | In-Person QR Scan |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/7943aef8-6547-48a6-8fe7-359838813b79" width="240" alt="Profile & Bonsai" /> | <img src="https://github.com/user-attachments/assets/10e815b3-ad1e-40a7-bea2-5034fdfe4508" width="240" alt="QR Code Scan" /> |
+
+<br />
+
+https://github.com/user-attachments/assets/f9814098-08fc-43ad-ae94-152001c8b78c
 
 <br /><br />
 

@@ -1,0 +1,141 @@
+name: Polish showcase
+
+# Frames every screenshot in the README and turns each video into a looping preview.
+on:
+  push:
+    branches: [main]
+    paths: [README.md, .github/workflows/polish.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: polish
+
+jobs:
+  polish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil
+      - name: Build images and previews
+        run: |
+          cat > /tmp/polish.py <<'PYTHON'
+          import os, re, subprocess, sys
+          from PIL import Image, ImageDraw
+          BASE = "https://github.com/user-attachments/assets/"
+          W, H, BZ, R = 600, 1224, 16, 76          # screen size, bezel, screen corner radius
+          FW, FH = W + 2*BZ, H + 2*BZ
+          MAX_SECONDS, MAX_BYTES = 40, 6_000_000   # length and file size of a video preview
+          os.makedirs("assets", exist_ok=True); os.makedirs("/tmp/src", exist_ok=True)
+          failed = []
+
+          def run(*a): return subprocess.run(a, check=True, capture_output=True, text=True)
+
+          def fetch(url):
+              p = "/tmp/src/" + re.sub(r"\W+", "_", url)
+              if not os.path.exists(p):
+                  run("curl", "-fsSL", "--retry", "4", "--retry-all-errors", "-o", p, url)
+              return p
+
+          def rounded(size, box, r):
+              m = Image.new("L", (size[0]*4, size[1]*4), 0)
+              ImageDraw.Draw(m).rounded_rectangle([box[0]*4, box[1]*4, box[2]*4-1, box[3]*4-1], r*4, fill=255)
+              return m.resize(size, Image.LANCZOS)
+
+          def frame():                             # black device frame with a soft grey rim
+              f = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+              f.paste((128, 128, 133, 255), (0, 0), rounded((FW, FH), (0, 0, FW, FH), R+BZ))
+              f.paste((10, 10, 12, 255), (0, 0), rounded((FW, FH), (3, 3, FW-3, FH-3), R+BZ-3))
+              return f
+          FRAME, SCREEN = frame(), rounded((FW, FH), (BZ, BZ, BZ+W, BZ+H), R)
+
+          def cover(im, w, h):
+              s = max(w/im.width, h/im.height)
+              im = im.resize((max(w, round(im.width*s)), max(h, round(im.height*s))), Image.LANCZOS)
+              x, y = (im.width-w)//2, (im.height-h)//2
+              return im.crop((x, y, x+w, y+h))
+
+          def still(url, out):
+              im = cover(Image.open(fetch(url)).convert("RGB"), W, H)
+              page = Image.new("RGB", (FW, FH)); page.paste(im, (BZ, BZ))
+              f = FRAME.copy(); f.paste(page, (0, 0), SCREEN)
+              f.save(out, quality=92, method=6)
+
+          def logo(url, out):
+              im = cover(Image.open(fetch(url)).convert("RGBA"), 400, 400)
+              bg = Image.new("RGBA", (400, 400), "white"); bg.alpha_composite(im)
+              bg.putalpha(rounded((400, 400), (0, 0, 400, 400), 90)); bg.save(out, quality=95)
+
+          def movie(url, out):                     # looping preview, starts on a real frame
+              src = fetch(url)
+              log = subprocess.run(["ffmpeg", "-hide_banner", "-t", "10", "-i", src, "-vf",
+                  "blackdetect=d=0.03:pix_th=0.08:pic_th=0.98", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
+              m = re.search(r"black_start:0(?:\.0\d*)? black_end:([\d.]+)", log)
+              start = float(m[1]) + 0.03 if m else 0
+              FRAME.save("/tmp/frame.png"); SCREEN.save("/tmp/mask.png")
+              for fps, q, w in ((15, 75, 520), (12, 65, 480), (10, 55, 440), (8, 45, 400), (8, 30, 360)):
+                  g = (f"[0:v]fps={fps},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
+                       f"pad={FW}:{FH}:{BZ}:{BZ}[v];[2:v]format=gray[m];[v][m]alphamerge[s];"
+                       f"[1:v][s]overlay=format=auto,scale={w}:-2:flags=lanczos,format=yuva420p")
+                  run("ffmpeg", "-y", "-v", "error", "-ss", str(start), "-t", str(MAX_SECONDS), "-i", src,
+                      "-i", "/tmp/frame.png", "-i", "/tmp/mask.png", "-filter_complex", g,
+                      "-an", "-c:v", "libwebp_anim", "-quality", str(q), "-compression_level", "4", "-loop", "0", out)
+                  if os.path.getsize(out) <= MAX_BYTES: break
+              print(f"{out}: {os.path.getsize(out)/1e6:.1f} MB at {fps} fps")
+
+          def make(fn, url, name):
+              out = f"assets/{name}.webp"
+              try:
+                  if not os.path.exists(out): fn(url, out)
+                  return out
+              except Exception as e:
+                  if os.path.exists(out): os.remove(out)
+                  failed.append(name); print("FAILED", name, url, getattr(e, "stderr", e)); return None
+
+          def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+          md = open("README.md", encoding="utf-8").read()
+
+          def img(m):
+              tag = m[0]; src = re.search(r'src="([^"]+)"', tag); alt = re.search(r'alt="([^"]*)"', tag)
+              if not src: return tag
+              u = src[1]; name = slug(alt[1] if alt else "") or "screen"
+              if u.startswith(BASE): p = make(still, u, f"{name}-{u[len(BASE):][:6]}")
+              elif u.startswith("https://github.com/orbit-sports.png"): p = make(logo, u, "logo")
+              else: return tag
+              return tag.replace(f'src="{u}"', f'src="{p}"') if p else tag
+          md = re.sub(r"<img\b[^>]*>", img, md)
+
+          def hero(m):                             # [screen] [video, larger] [screen]
+              key, body = m[1], m[2]
+              v = re.search(r"^" + re.escape(BASE) + r"([0-9a-f-]{36})\s*$", body, re.M)
+              if not v: return m[0]
+              p = make(movie, BASE + v[1], f"video-{key}-{v[1][:6]}")
+              if not p: return m[0]
+              cells = re.findall(r"<a [^>]*><img[^>]*></a>", body)
+              cells.insert(len(cells)//2, f'<a href="{BASE}{v[1]}"><img src="{p}" alt="{key} video" width="34%"></a>')
+              cells = [c.replace("<img ", '<img align="middle" ', 1) if 'align=' not in c else c for c in cells]
+              return f'<!-- hero:{key} -->\n<p align="center">\n  ' + "&nbsp;&nbsp;\n  ".join(cells) + f"\n</p>\n<!-- /hero:{key} -->"
+          md = re.sub(r"<!-- hero:(\w+) -->(.*?)<!-- /hero:\1 -->", hero, md, flags=re.S)
+
+          open("README.md", "w", encoding="utf-8").write(md)
+          if failed:
+              open("/tmp/failed", "w").write(", ".join(failed))
+          PYTHON
+          /usr/bin/python3 /tmp/polish.py
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || git commit -m "Polish showcase media"
+          git pull --rebase
+          git push
+      - name: Report anything that could not be loaded
+        run: |
+          if [ -f /tmp/failed ]; then echo "::error::Not converted: $(cat /tmp/failed)"; exit 1; fi
